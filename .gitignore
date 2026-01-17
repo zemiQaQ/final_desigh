@@ -1,0 +1,13 @@
+# 忽略Microsoft Office临时文件
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+~$*.ppt
+~$*.pptx
+
+# 忽略其他临时文件和缓存
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
